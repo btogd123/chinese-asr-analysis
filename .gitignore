@@ -1,0 +1,25 @@
+# 音频文件（含个人语音，不上传）
+audio_samples/*.aac
+audio_samples/*.mp3
+audio_samples/*.m4a
+audio_samples/*.wav
+audio_samples/mono/
+
+# Python
+__pycache__/
+*.pyc
+
+# 输出（CSV 可以保留，报告可以保留）
+# output/*.csv 保留结果，不忽略
+
+# IDE
+.vscode/
+.idea/
+
+# API Key 文件
+*apiKey*.csv
+*apikey*.csv
+
+# 系统文件
+.DS_Store
+Thumbs.db
